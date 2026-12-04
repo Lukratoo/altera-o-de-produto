@@ -61,3 +61,74 @@ nav a:hover{
 
 
 }
+
+.container{
+    max-width: 1200px;
+    margin: 70px auto;
+    padding: 0 30px;
+}
+
+.product {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.product-visual {
+    background-color: #eae8e2;
+    border-radius: 20px;
+    padding: 25px;  
+}
+.model {
+    width: 100%;
+    height: 480px;
+}
+
+.product-info h1 {
+    font-size: 42px;
+    letter-spacing: 10px;
+    color: rgb(120, 12, 12);
+}
+
+.descripition {
+    color: #777;
+    font-size: 14px;
+    max-width: 380px;
+}
+
+.price{
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.color {
+    display: flex;
+    height: 50px;
+    width: 50px;
+    margin-bottom: 70px;
+    cursor: pointer;
+}
+
+.option-group{
+    display: flex;
+    gap: 14px;
+}
+
+.add-cart {
+    width: 400px;
+    padding: 19px;
+    border: none;
+    border-radius: 7px;
+    background: #eae8e2;
+    color: rgb(91, 8, 8);
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    transition: .3s;
+    justify-content: center;
+}
+.add-cart:hover{
+    background: #232020;
+}
